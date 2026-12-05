@@ -67,7 +67,7 @@ export function HeroSection({ nextAction }: HeroSectionProps) {
                             alt="Darivanje krvi u svijetloj transfuzijskoj ambulanti"
                             width={1440}
                             height={1920}
-                            priority
+                            preload
                             sizes="(max-width: 56rem) 190vw, 80vw"
                         />
                     </div>

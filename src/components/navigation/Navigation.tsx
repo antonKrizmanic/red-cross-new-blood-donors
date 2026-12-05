@@ -120,7 +120,7 @@ export function Navigation() {
                         alt=""
                         width={44}
                         height={44}
-                        priority
+                        loading="eager"
                     />
                     <span>Crveni križ Buje</span>
                 </a>

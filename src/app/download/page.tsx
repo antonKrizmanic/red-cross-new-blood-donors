@@ -75,7 +75,7 @@ export default function DownloadPage() {
                         alt=""
                         width={44}
                         height={44}
-                        priority
+                        loading="eager"
                     />
                     <span>Crveni križ Buje</span>
                 </a>
@@ -111,7 +111,7 @@ export default function DownloadPage() {
                                 alt={mobileAppContent.screenshotAlt}
                                 width={1080}
                                 height={1920}
-                                priority
+                                preload
                                 sizes="(max-width: 56rem) 70vw, 22rem"
                             />
                         </figure>

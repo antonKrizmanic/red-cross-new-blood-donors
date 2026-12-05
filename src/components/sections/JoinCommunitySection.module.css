@@ -99,19 +99,6 @@
     text-underline-offset: 0.2em;
 }
 
-.app > a svg {
-    width: 1.1em;
-    height: 1.1em;
-    color: var(--red);
-    transition: transform 0.35s var(--ease-settle);
-}
-
-@media (hover: hover) {
-    .app > a:hover svg {
-        transform: translateX(3px);
-    }
-}
-
 .channels {
     display: grid;
     align-content: start;
@@ -208,5 +195,18 @@
     .channels {
         position: sticky;
         top: 6rem;
+    }
+}
+
+.app > a svg {
+    width: 1.1em;
+    height: 1.1em;
+    color: var(--red);
+    transition: transform 0.35s var(--ease-settle);
+}
+
+@media (hover: hover) {
+    .app > a:hover svg {
+        transform: translateX(3px);
     }
 }
