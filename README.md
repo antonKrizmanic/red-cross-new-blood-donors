@@ -18,13 +18,13 @@ pnpm dev
 
 The site runs at <http://localhost:3005>.
 
-| Command       | What it does                       |
-| ------------- | ---------------------------------- |
-| `pnpm dev`    | Starts the development server      |
-| `pnpm build`  | Creates a production build         |
-| `pnpm start`  | Serves the production build        |
-| `pnpm lint`   | Checks and fixes code with Biome   |
-| `pnpm format` | Formats code with Biome            |
+| Command       | What it does                     |
+| ------------- | -------------------------------- |
+| `pnpm dev`    | Starts the development server    |
+| `pnpm build`  | Creates a production build       |
+| `pnpm start`  | Serves the production build      |
+| `pnpm lint`   | Checks and fixes code with Biome |
+| `pnpm format` | Formats code with Biome          |
 
 ## Updating content
 

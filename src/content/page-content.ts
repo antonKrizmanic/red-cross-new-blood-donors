@@ -472,6 +472,114 @@ export const donationActions: DonationAction[] = [
         description:
             'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
     },
+    {
+        date: new Date('2027-01-15'),
+        title: '15.01.2027. – Grad Novigrad',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Sportska dvorana',
+        address: 'Marketi 2, 52466 Novigrad',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-02-10'),
+        title: '10.02.2027. – Grad Buje',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Buje',
+        address: 'Trg Josipa Broza Tita 17, 52460 Buje',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-03-31'),
+        title: '31.03.2027. – Grad Umag',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Umag',
+        address: 'Brolo 1, 52470 Umag',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-04-26'),
+        title: '26.04.2027. – Grad Umag',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Umag',
+        address: 'Brolo 1, 52470 Umag',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-05-12'),
+        title: '12.05.2027. – Grad Buje',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Buje',
+        address: 'Trg Josipa Broza Tita 17, 52460 Buje',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-06-28'),
+        title: '28.06.2027. – Grad Umag',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Umag',
+        address: 'Brolo 1, 52470 Umag',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-07-12'),
+        title: '12.07.2027. – Grad Novigrad',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Sportska dvorana',
+        address: 'Marketi 2, 52466 Novigrad',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-08-11'),
+        title: '11.08.2027. – Grad Buje',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Buje',
+        address: 'Trg Josipa Broza Tita 17, 52460 Buje',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-09-20'),
+        title: '20.09.2027. – Grad Umag',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Umag',
+        address: 'Brolo 1, 52470 Umag',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-10-11'),
+        title: '11.10.2027. – Grad Novigrad',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Sportska dvorana',
+        address: 'Marketi 2, 52466 Novigrad',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-11-13'),
+        title: '13.11.2027. – Grad Buje',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Buje',
+        address: 'Trg Josipa Broza Tita 17, 52460 Buje',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
+    {
+        date: new Date('2027-12-29'),
+        title: '29.12.2027. – Grad Umag',
+        time: '09:00 - 17:00 (pauza 13:00 - 14:00)',
+        location: 'Zajednica Talijana Umag',
+        address: 'Brolo 1, 52470 Umag',
+        description:
+            'Za točnu lokaciju pratite naše objave na društvenim mrežama i lokalnim medijima.',
+    },
 ];
 
 const ONE_DAY_MS = 24 * 60 * 60 * 1000;
